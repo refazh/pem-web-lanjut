@@ -12,5 +12,7 @@ latihan004 - pertemuan 3 + praktikum
 
 latihan005 - pertemuan 4
 
+latihan009 - pertemuan 9 (materi tambahan)
+
 ----------------------------------
 note: -p -> praktikum
